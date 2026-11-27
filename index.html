@@ -56,8 +56,8 @@
   "description": "Servicios de contabilidad, impuestos, planillas, facturación electrónica y automatización contable en El Salvador.",
   "telephone": "+503 7965-8120",
   "email": "henryrecinos@gmail.com",
-  "address": { "@type": "PostalAddress", "streetAddress": "Colonia Mugdan", "addressLocality": "San Salvador", "addressCountry": "SV" },
-  "areaServed": { "@type": "Country", "name": "El Salvador" },
+  "address": { "@type": "PostalAddress", "addressLocality": "San Salvador", "addressCountry": "SV" },
+  "areaServed": ["San Salvador", "Centro Histórico de San Salvador", "Antiguo Cuscatlán", "Santa Tecla", "Soyapango", "Mejicanos", "San Marcos", "Ilopango", "Apopa", "Ciudad Delgado", "El Salvador"],
   "openingHoursSpecification": [
     { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "08:00", "closes": "18:00" },
     { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "08:00", "closes": "12:00" }
@@ -500,7 +500,7 @@
 <!-- BARRA SUPERIOR -->
 <div class="topbar">
   <div>
-    <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0119 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Colonia Mugdan, San Salvador</span>
+    <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0119 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Área metropolitana de San Salvador · Atención con cita</span>
     <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z"/></svg><a href="tel:+50379658120">7965-8120</a></span>
     <span><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14"/><path d="M3 7l9 6 9-6"/></svg><a href="mailto:henryrecinos@gmail.com">henryrecinos@gmail.com</a></span>
   </div>
@@ -928,7 +928,7 @@
       <details><summary>¿La primera consulta tiene costo?</summary><p>No. La reunión de diagnóstico inicial es sin costo y sin compromiso. En ella evaluamos su situación y le presentamos una propuesta de servicio adecuada.</p></details>
       <details><summary>¿Atienden a personas naturales o solo a empresas?</summary><p>Atendemos tanto a personas naturales con actividad económica como a microempresas, pequeñas y medianas empresas, sociedades y organizaciones sin fines de lucro.</p></details>
       <details><summary>¿Pueden ponerse al día con declaraciones atrasadas?</summary><p>Sí. Realizamos un diagnóstico de obligaciones pendientes y preparamos un plan para regularizar su situación ante el Ministerio de Hacienda, minimizando multas cuando la normativa lo permite.</p></details>
-      <details><summary>¿Cómo se entrega la documentación?</summary><p>Puede entregarla de forma física en nuestra oficina o de manera digital. Le indicamos claramente qué documentos se requieren cada mes y las fechas límite.</p></details>
+      <details><summary>¿Cómo se entrega la documentación?</summary><p>Puede entregarla de forma física en nuestras reuniones presenciales o de manera digital. Le indicamos claramente qué documentos se requieren cada mes y las fechas límite.</p></details>
       <details><summary>¿Ofrecen servicios de auditoría?</summary><p>Sí. Los servicios de auditoría externa, auditoría fiscal y dictamen fiscal se prestan a través de firmas de auditoría autorizadas con las que trabajamos en alianza. Nosotros coordinamos el proceso para que usted tenga un solo punto de contacto.</p></details>
       <details><summary>¿Me pueden ayudar a implementar la facturación electrónica?</summary><p>Sí. Le orientamos desde el registro como emisor y la obtención de la firma electrónica hasta la elección del sistema de emisión y el control contable de sus DTE.</p></details>
       <details><summary>¿Es seguro automatizar mi contabilidad con inteligencia artificial?</summary><p>Sí, cuando se hace con controles adecuados. Su información se maneja con estricta confidencialidad y cada resultado generado por las herramientas es revisado y validado por un Contador Público antes de registrarse o presentarse.</p></details>
@@ -963,7 +963,7 @@
         <div class="contact-details">
           <div class="contact-item">
             <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0119 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></div>
-            <div><div class="contact-label">Dirección</div><div class="contact-value">Colonia Mugdan<br>San Salvador, El Salvador</div></div>
+            <div><div class="contact-label">Zona de atención</div><div class="contact-value">Área metropolitana de San Salvador, incluido el Centro Histórico<br>Reuniones presenciales con cita previa</div></div>
           </div>
           <div class="contact-item">
             <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z"/></svg></div>
@@ -977,9 +977,6 @@
             <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
             <div><div class="contact-label">Horario de atención</div><div class="contact-value">Lunes a viernes: 8:00 a.m. – 6:00 p.m.<br>Sábados: 8:00 a.m. – 12:00 m.</div></div>
           </div>
-        </div>
-        <div class="map-box">
-          <iframe title="Mapa: Colonia Mugdan, San Salvador" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Colonia%20Mugdan%2C%20San%20Salvador%2C%20El%20Salvador&z=15&output=embed"></iframe>
         </div>
       </div>
 
@@ -1072,7 +1069,7 @@
     <div>
       <h2>Contacto</h2>
       <ul>
-        <li>Colonia Mugdan, San Salvador</li>
+        <li>Área metropolitana de San Salvador · Con cita previa</li>
         <li><a href="tel:+50379658120">(503) 7965-8120</a></li>
         <li><a href="mailto:henryrecinos@gmail.com">henryrecinos@gmail.com</a></li>
         <li>Lun – Vie 8:00 – 18:00 · Sáb 8:00 – 12:00</li>
