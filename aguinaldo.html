@@ -21,7 +21,7 @@
 <meta name="twitter:image" content="https://henryrecinos-hue.github.io/og-image.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
 <script>
   window.GA_ID = 'G-2YGSVZKDQ1';
   window.dataLayer = window.dataLayer || [];
@@ -63,7 +63,7 @@
     --gold: #c6a15b; --gold-light: #e0c48a; --gold-ink: #8a6a2c; --gold-deep: #9a7633;
     --ivory: #faf8f4; --paper: #ffffff; --ink: #1c2433; --muted: #5d6779; --line: #e4e0d6;
     --ok: #2f7d5b; --warn: #a2551f;
-    --serif: 'Playfair Display', Georgia, serif;
+    --serif: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
     --sans: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
   }
   html { scroll-behavior: smooth; }
@@ -71,14 +71,22 @@
   a { color: inherit; }
   :focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
 
-  /* Barra */
-  .bar { background: var(--paper); border-bottom: 1px solid var(--line); padding: 0.9rem 6%; display: flex; justify-content: space-between; align-items: center; gap: 1rem; position: sticky; top: 0; z-index: 50; }
-  .brand { text-decoration: none; display: flex; align-items: center; gap: 0.75rem; }
-  .mono { width: 40px; height: 40px; border: 1.5px solid var(--gold); display: grid; place-items: center; font-family: var(--serif); font-weight: 600; color: var(--navy); font-size: 1.05rem; letter-spacing: -0.04em; }
-  .brand strong { display: block; font-family: var(--serif); font-size: 1.05rem; color: var(--navy); font-weight: 600; line-height: 1.1; }
-  .brand small { display: block; font-size: 0.66rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--gold-ink); font-weight: 600; margin-top: 0.15rem; }
-  .bar-cta { font-size: 0.72rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; padding: 0.65rem 1.2rem; background: var(--navy); color: #fff; text-decoration: none; white-space: nowrap; }
-  .bar-cta:hover { background: var(--navy-light); }
+  /* Barra superior y menú (igual a la página principal) */
+  .topbar { background: var(--navy); color: rgba(255,255,255,0.75); font-size: 0.74rem; padding: 0.55rem 6%; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 0.5rem; letter-spacing: 0.02em; }
+  .topbar span { display: inline-flex; align-items: center; gap: 0.45rem; margin-right: 1.6rem; }
+  .topbar svg { width: 13px; height: 13px; stroke: var(--gold-light); fill: none; stroke-width: 1.8; flex-shrink: 0; }
+  .topbar a { text-decoration: none; color: var(--gold-light); }
+  nav { position: sticky; top: 0; z-index: 100; display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; padding: 0.9rem 6%; background: rgba(255,255,255,0.97); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); }
+  .brand { display: flex; align-items: center; gap: 0.85rem; text-decoration: none; flex-shrink: 0; }
+  .brand-logo { height: 52px; width: auto; display: block; }
+  .brand-text strong { display: block; font-family: var(--serif); letter-spacing: -0.02em; font-size: 1.12rem; color: var(--navy); font-weight: 700; line-height: 1.1; }
+  .brand-text small { display: block; font-size: 0.72rem; letter-spacing: 0.02em; color: var(--ink); margin-top: 0.15rem; }
+  .brand-tag { display: block; font-size: 0.6rem; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: var(--gold-ink); margin-top: 0.15rem; }
+  .nav-links { display: flex; gap: 1.8rem; list-style: none; }
+  .nav-links a { font-size: 0.78rem; font-weight: 500; color: var(--ink); text-decoration: none; letter-spacing: 0.03em; padding: 0.3rem 0; border-bottom: 1.5px solid transparent; }
+  .nav-links a:hover, .nav-links a.active { border-color: var(--gold); color: var(--navy); }
+  .nav-cta { font-size: 0.74rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; padding: 0.7rem 1.4rem; background: var(--navy); color: #fff; text-decoration: none; white-space: nowrap; }
+  .nav-cta:hover { background: var(--navy-light); }
 
   /* Portada */
   .hero { background: linear-gradient(160deg, var(--navy) 40%, var(--navy-mid) 100%); color: #fff; padding: 3.5rem 6% 7rem; position: relative; overflow: hidden; }
@@ -86,8 +94,8 @@
   .hero-in { position: relative; max-width: 1080px; margin: 0 auto; }
   .eyebrow { display: inline-flex; align-items: center; gap: 0.7rem; font-size: 0.7rem; letter-spacing: 0.22em; text-transform: uppercase; color: var(--gold-light); margin-bottom: 1rem; }
   .eyebrow::before { content: ''; width: 32px; height: 1px; background: var(--gold); }
-  h1 { font-family: var(--serif); font-weight: 500; font-size: clamp(2rem, 4.4vw, 3.2rem); line-height: 1.15; margin-bottom: 0.9rem; }
-  h1 em { color: var(--gold-light); font-style: italic; font-weight: 400; }
+  h1 { font-family: var(--serif); letter-spacing: -0.02em; font-weight: 700; font-size: clamp(2rem, 4.4vw, 3.2rem); line-height: 1.15; margin-bottom: 0.9rem; }
+  h1 em { color: var(--gold-light); font-style: normal; font-weight: inherit; }
   .hero p { color: rgba(255,255,255,0.78); max-width: 640px; font-weight: 300; }
 
   /* Tarjeta principal */
@@ -115,7 +123,7 @@
 
   .result { background: var(--navy); color: #fff; padding: 2rem; }
   .result h2 { font-family: var(--sans); font-size: 0.68rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--gold-light); font-weight: 600; margin-bottom: 0.6rem; }
-  .big { font-family: var(--serif); font-size: clamp(2.4rem, 5vw, 3.2rem); line-height: 1; color: #fff; font-variant-numeric: tabular-nums; }
+  .big { font-family: var(--serif); letter-spacing: -0.02em; font-weight: 600; font-size: clamp(2.4rem, 5vw, 3.2rem); line-height: 1; color: #fff; font-variant-numeric: tabular-nums; }
   .big-sub { font-size: 0.85rem; color: rgba(255,255,255,0.7); margin: 0.5rem 0 1.4rem; }
   .row { display: flex; justify-content: space-between; gap: 1rem; padding: 0.6rem 0; border-bottom: 1px solid rgba(255,255,255,0.1); font-size: 0.88rem; color: rgba(255,255,255,0.78); }
   .row strong { color: #fff; font-weight: 600; text-align: right; font-variant-numeric: tabular-nums;  white-space: nowrap; }
@@ -148,14 +156,14 @@
 
   /* Contenido */
   .content { max-width: 860px; margin: 4rem auto 0; padding: 0 6%; }
-  .content h2 { font-family: var(--serif); font-weight: 500; font-size: clamp(1.5rem, 2.8vw, 2rem); color: var(--navy); margin: 2.4rem 0 0.8rem; }
-  .content h2 em { color: var(--gold-deep); font-weight: 400; }
+  .content h2 { font-family: var(--serif); letter-spacing: -0.02em; font-weight: 700; font-size: clamp(1.5rem, 2.8vw, 2rem); color: var(--navy); margin: 2.4rem 0 0.8rem; }
+  .content h2 em { color: var(--gold-deep); font-weight: inherit; }
   .content p { color: var(--muted); margin-bottom: 0.9rem; }
   .content p strong { color: var(--navy); }
   .ex { background: var(--paper); border: 1px solid var(--line); border-left: 3px solid var(--gold); padding: 1.2rem 1.4rem; margin: 1rem 0; font-size: 0.9rem; color: var(--ink); }
   details { background: var(--paper); border: 1px solid var(--line); margin-bottom: 0.7rem; }
   details[open] { border-color: var(--gold); }
-  summary { list-style: none; cursor: pointer; padding: 1.1rem 1.4rem; font-family: var(--serif); font-size: 1.02rem; color: var(--navy); display: flex; justify-content: space-between; gap: 1rem; }
+  summary { list-style: none; cursor: pointer; padding: 1.1rem 1.4rem; font-family: var(--serif); letter-spacing: -0.02em; font-weight: 600; font-size: 1.02rem; color: var(--navy); display: flex; justify-content: space-between; gap: 1rem; }
   summary::-webkit-details-marker { display: none; }
   summary::after { content: '+'; font-family: var(--sans); color: var(--gold-ink); font-size: 1.2rem; }
   details[open] summary::after { content: '–'; }
@@ -163,21 +171,41 @@
 
   .cta { max-width: 1080px; margin: 4rem auto; padding: 0 6%; }
   .cta-in { background: linear-gradient(120deg, var(--navy), var(--navy-light)); color: #fff; padding: 2.4rem; display: flex; justify-content: space-between; align-items: center; gap: 1.5rem; flex-wrap: wrap; }
-  .cta-in h2 { font-family: var(--serif); font-weight: 500; font-size: 1.6rem; }
+  .cta-in h2 { font-family: var(--serif); letter-spacing: -0.02em; font-weight: 700; font-size: 1.6rem; }
   .cta-in h2 em { color: var(--gold-light); }
   .cta-in p { color: rgba(255,255,255,0.72); font-size: 0.9rem; margin-top: 0.3rem; }
 
-  footer { background: var(--navy); color: rgba(255,255,255,0.65); padding: 2rem 6%; font-size: 0.8rem; text-align: center; }
-  footer a { color: var(--gold-light); text-decoration: none; }
+  footer { background: var(--navy); color: rgba(255,255,255,0.72); padding: 3rem 6% 1.8rem; }
+  .footer-grid { max-width: 1080px; margin: 0 auto; display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 2.5rem; padding-bottom: 2rem; border-bottom: 1px solid rgba(255,255,255,0.1); }
+  .footer-logo-tile { background: var(--ivory); padding: 0.6rem 0.7rem; display: inline-flex; border-bottom: 2px solid var(--gold); }
+  .footer-logo-tile .brand-logo { height: 54px; }
+  footer .brand { flex-direction: column; align-items: flex-start; gap: 1rem; }
+  footer .brand-text strong { color: #fff; }
+  footer .brand-text small { color: rgba(255,255,255,0.8); }
+  footer .brand-tag { color: var(--gold-light); }
+  footer h2 { font-family: var(--sans); font-size: 0.7rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--gold-light); margin-bottom: 1rem; font-weight: 600; }
+  footer ul { list-style: none; display: flex; flex-direction: column; gap: 0.55rem; }
+  footer ul a, footer ul li { font-size: 0.85rem; text-decoration: none; color: rgba(255,255,255,0.72); }
+  footer ul a:hover { color: var(--gold-light); }
+  .footer-bottom { max-width: 1080px; margin: 0 auto; padding-top: 1.4rem; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 1rem; font-size: 0.76rem; color: rgba(255,255,255,0.55); }
   .disclaimer { font-size: 0.74rem; color: var(--muted); max-width: 860px; margin: 1.5rem auto 0; padding: 0 6%; }
 
   @media (max-width: 820px) {
     .grid2 { grid-template-columns: 1fr; gap: 1.6rem; }
     .panel { padding: 1.4rem; }
-    .bar-cta { display: none; }
+  }
+  @media (max-width: 1024px) { .nav-links { display: none; } }
+  @media (max-width: 680px) {
+    .topbar { display: none; }
+    nav { padding: 0.75rem 5%; }
+    .brand-logo { height: 44px; }
+    .brand-text strong { font-size: 1rem; }
+    .brand-tag { font-size: 0.54rem; letter-spacing: 0.1em; }
+    .nav-cta { display: none; }
+    .footer-grid { grid-template-columns: 1fr; gap: 2rem; }
   }
   @media print {
-    .bar, .hero, .tabs, .actions, .emp-actions, .content, .cta, footer, .disclaimer, #panel-trab { display: none !important; }
+    .topbar, nav, .hero, .tabs, .actions, .emp-actions, .content, .cta, footer, .disclaimer, #panel-trab { display: none !important; }
     .wrap { margin: 0; padding: 0; } .card { box-shadow: none; }
     #panel-emp { display: block !important; } .del { display: none; }
   }
@@ -185,13 +213,27 @@
 </head>
 <body>
 
-<header class="bar">
-  <a class="brand" href="https://henryrecinos-hue.github.io/" aria-label="Ir a la página de Lic. Henry Recinos">
-    <span class="mono" aria-hidden="true">HR</span>
-    <span><strong>Henry Recinos</strong><small>Contador Público · CVPCPA</small></span>
+<div class="topbar">
+  <div>
+    <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0119 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Área metropolitana de San Salvador · Atención con cita</span>
+    <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z"/></svg><a href="tel:+50379658120">7965-8120</a></span>
+    <span><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14"/><path d="M3 7l9 6 9-6"/></svg><a href="mailto:henryrecinos@gmail.com">henryrecinos@gmail.com</a></span>
+  </div>
+</div>
+
+<nav aria-label="Principal">
+  <a class="brand" href="https://henryrecinos-hue.github.io/" aria-label="Lic. Henry Recinos, ir a la página principal">
+    <img class="brand-logo" src="logo-hr.webp" alt="" width="43" height="52">
+    <div class="brand-text"><strong>Henry Recinos</strong><small>Lic. en Contaduría Pública</small><span class="brand-tag">Contabilidad · Impuestos · Auditoría</span></div>
   </a>
-  <a class="bar-cta" href="https://wa.me/50379658120?text=Buen%20d%C3%ADa%20Lic.%20Recinos%2C%20necesito%20ayuda%20con%20el%20c%C3%A1lculo%20del%20aguinaldo." target="_blank" rel="noopener" data-wa="barra">Consultar por WhatsApp</a>
-</header>
+  <ul class="nav-links">
+    <li><a href="https://henryrecinos-hue.github.io/#servicios">Servicios</a></li>
+    <li><a href="https://henryrecinos-hue.github.io/#perfil">Perfil</a></li>
+    <li><a href="https://henryrecinos-hue.github.io/#herramientas" class="active">Herramientas</a></li>
+    <li><a href="https://henryrecinos-hue.github.io/#contacto">Contacto</a></li>
+  </ul>
+  <a class="nav-cta" href="https://wa.me/50379658120?text=Buen%20d%C3%ADa%20Lic.%20Recinos%2C%20necesito%20ayuda%20con%20el%20c%C3%A1lculo%20del%20aguinaldo." target="_blank" rel="noopener" data-wa="barra">Consultar por WhatsApp</a>
+</nav>
 
 <section class="hero">
   <div class="hero-in">
@@ -302,7 +344,35 @@
 <p class="disclaimer">Cálculo referencial basado en el Código de Trabajo de El Salvador y en la exención de renta de hasta $1,500 vigente para 2026. No sustituye la revisión de un profesional para casos con salario variable, interrupciones de la relación laboral o condiciones más favorables pactadas en contrato.</p>
 
 <footer>
-  © <span id="year">2026</span> <a href="https://henryrecinos-hue.github.io/">Lic. Henry Recinos</a> · Contador Público · Área metropolitana de San Salvador · <a href="tel:+50379658120">7965-8120</a>
+  <div class="footer-grid">
+    <div>
+      <a class="brand" href="https://henryrecinos-hue.github.io/" aria-label="Lic. Henry Recinos, ir a la página principal">
+        <span class="footer-logo-tile"><img class="brand-logo" src="logo-hr.webp" alt="" width="45" height="54" loading="lazy"></span>
+        <div class="brand-text"><strong>Henry Recinos</strong><small>Lic. en Contaduría Pública</small><span class="brand-tag">Contabilidad · Impuestos · Auditoría</span></div>
+      </a>
+    </div>
+    <div>
+      <h2>Herramientas</h2>
+      <ul>
+        <li><a href="aguinaldo.html">Calculadora de aguinaldo</a></li>
+        <li><a href="https://henryrecinos-hue.github.io/Indemnizacion-por-despido-y-Retiro-Voluntario/">Liquidación laboral</a></li>
+        <li><a href="https://henryrecinos-hue.github.io/Generador-de-Planillas-de-Salarios/">Planilla de salarios</a></li>
+        <li><a href="https://henryrecinos-hue.github.io/#herramientas">Ver todas</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2>Contacto</h2>
+      <ul>
+        <li>Área metropolitana de San Salvador · Con cita previa</li>
+        <li><a href="tel:+50379658120">(503) 7965-8120</a></li>
+        <li><a href="mailto:henryrecinos@gmail.com">henryrecinos@gmail.com</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© <span id="year">2026</span> Lic. Henry Recinos · Contador Público · CVPCPA</span>
+    <span>Contabilidad · Impuestos · Asesoría Financiera · El Salvador</span>
+  </div>
 </footer>
 
 <script>
